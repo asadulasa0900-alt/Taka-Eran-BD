@@ -103,7 +103,7 @@
     <div id="mainAppContainer">
         <!-- Live Running News Ticker -->
         <div class="marquee-container">
-            <span>ধন্যবাদ আপনাকে আমাদের অ্যাপসে জয়েন হওয়ার জন্য। এখানে আপনারা রেগুলার ভাবে কাজ করুন। নতুন নতুন টাস্ক আপনাদের জন্য দেওয়া হবে। - Developer: MD.Asadul Islam Phone nombor:01933232681 (Sarishabarhi 2050)</span>
+            <span>ধন্যবাদ আপনাকে আমাদের অ্যাপসে জয়েন হওয়ার জন্য❤️ এখানে আপনারা রেগুলার ভাবে কাজ করুন💥 নতুন নতুন টাস্ক আপনাদের জন্য দেওয়া হবে😍 - Developer: MD.Asadul Islam Phone nombor:01933232681 (Sarishabarhi 2050)</span>
         </div>
 
         <div class="header">
@@ -234,9 +234,9 @@
         <div id="page4" class="app-page">
             <div class="card">
                 <h4>🔥 হিলস ট্যাপ ট্যাপ ইনকাম</h4>
-                <p style="font-size: 12px; margin-bottom: 5px;">প্রতি ৫০ ট্যাপে বিজ্ঞাপন আসবে!</p>
-                <p style="font-size: 11px; color: #f59e0b; margin-bottom: 3px;">আজকের ট্যাপ কাউন্ট: <span id="dailyTapCountShow">0</span>/1000</p>
-                <p style="font-size: 10px; color: #9ca3af; margin-bottom: 10px;">বর্তমান সেশন ট্যাপ: <span id="tapSessionCount">0</span>/50</p>
+                <p style="font-size: 12px; margin-bottom: 5px;">প্রতি ৬০ ট্যাপে বিজ্ঞাপন আসবে!</p>
+                <p style="font-size: 11px; color: #f59e0b; margin-bottom: 3px;">আজকের ট্যাপ কাউন্ট: <span id="dailyTapCountShow">0</span>/1100</p>
+                <p style="font-size: 10px; color: #9ca3af; margin-bottom: 10px;">বর্তমান সেশন ট্যাপ: <span id="tapSessionCount">0</span>/60</p>
                 
                 <div class="taptap-circle-3d" onclick="handleTap()">
                     <span style="font-size: 20px; letter-spacing: 1px;">TAP</span>
@@ -259,7 +259,7 @@
         <div id="page5" class="app-page">
             <div class="card" style="text-align: left;">
                 <h4 style="text-align: center; margin-bottom: 10px; color: #10b981;">টাকা উত্তোলন (উইথড্র)</h4>
-                <p style="font-size: 11px; color: #ef4444; margin-bottom: 8px;">* শর্ত: সর্বনিম্ন ৩টি রেফার,  ৫ টি যে কোন টাক্স কমপ্লিট করতে হবে  এবং ২২০টি অ্যাড দেখতে হবে। প্রতি উইথড্রতে ১০ টাকা ফি কাটা হবে।</p>
+                <p style="font-size: 11px; color: #ef4444; margin-bottom: 8px;">* শর্ত: সর্বনিম্ন ২টি রেফার,  ৫ টি যে কোন টাক্স কমপ্লিট করতে হবে  এবং ৩২০টি অ্যাড দেখতে হবে। প্রতি উইথড্রতে ১০ টাকা ফি কাটা হবে।</p>
                 <label style="font-size: 12px;">মাধ্যম:</label>
                 <select id="wMethod">
                     <option value="bkash">বিকাশ</option>
@@ -361,7 +361,7 @@
                 const referrerId = urlParams.get('ref');
 
                 let initialData = {
-                    balance: 0.00,
+                    balance: 3.00,
                     token: 0,
                     spins: 1,
                     adsWatched: 0,
@@ -543,7 +543,7 @@
                 if(specialStatus) specialStatus.innerText = "আজকের স্পেশাল অ্যাড নেওয়া সম্পন্ন হয়েছে!";
             } else {
                 if(specialBtn) { specialBtn.removeAttribute('disabled'); specialBtn.style.opacity = '1'; }
-                if(specialStatus) specialStatus.innerText = "দৈনিক লিমিট: ১ বার (৳১.৫০)";
+                if(specialStatus) specialStatus.innerText = "দৈনিক লিমিট: ১ বার (৳0.70)";
             }
 
             let ludoRem = 5 - ludoPlayedCount;
@@ -777,7 +777,7 @@
             if(round === 2 && ad2Count >= 10) { alert('রাউন্ড ২ এর ১০টি অ্যাড দেখা শেষ! ২৪ ঘণ্টা পর অটোমেটিক পুনরায় চালু হবে।'); return; }
 
             setTimeout(() => {
-                globalBalance += 0.40;
+                globalBalance += 0.30;
                 totalAdsWatched++;
                 
                 let updateObj = {
@@ -796,7 +796,7 @@
                 }
 
                 db.ref('users/' + uid).update(updateObj);
-                alert('অ্যাড দেখার জন্য ৳০.৪০ যোগ হয়েছে!');
+                alert('অ্যাড দেখার জন্য ৳০.30 যোগ হয়েছে!');
             }, 5000);
         });
     }
@@ -815,7 +815,7 @@
                 setTimeout(() => {
                     alert('তৃতীয় ও শেষ অ্যাডটি খুলছে...');
                     setTimeout(() => {
-                        globalBalance += 1.50;
+                        globalBalance += 0.50;
                         totalAdsWatched += 3;
                         lastSpecialAdDate = today;
 
@@ -824,7 +824,7 @@
                             adsWatched: totalAdsWatched,
                             lastSpecialAdDate: lastSpecialAdDate 
                         });
-                        alert('অভিনন্দন! ৩টি স্পেশাল অ্যাড দেখার জন্য ৳১.৫০ যোগ হয়েছে।');
+                        alert('অভিনন্দন! ৩টি স্পেশাল অ্যাড দেখার জন্য ৳০.৫০ যোগ হয়েছে।');
                     }, 4000);
                 }, 4000);
             }, 4000);
@@ -840,7 +840,7 @@
             }
             globalBalance += 0.75;
             db.ref('users/' + uid).update({ balance: globalBalance, lastCheckIn: today });
-            alert('সফল! ডেইলি চেকিং থেকে ৳০.৭৫ যোগ হয়েছে।');
+            alert('সফল! ডেইলি চেকিং থেকে ৳০.৫০ যোগ হয়েছে।');
         });
     }
 
@@ -868,8 +868,8 @@
     }
 
     function handleTap() {
-        if (dailyTapCount >= 1000) {
-            alert('আজকের মতো আপনার ১০০০টি ট্যাপ করার দৈনিক সীমা শেষ হয়েছে!');
+        if (dailyTapCount >= 1100) {
+            alert('আজকের মতো আপনার ১১০০টি ট্যাপ করার দৈনিক সীমা শেষ হয়েছে!');
             return;
         }
 
@@ -894,13 +894,13 @@
             lastTapDate: new Date().toDateString()
         });
 
-        if (sessionTapCount >= 50) {
+        if (sessionTapCount >= 60) {
             sessionTapCount = 0;
             db.ref('users/' + uid).update({ sessionTapCount: 0 });
             if(document.getElementById('tapSessionCount')) {
                 document.getElementById('tapSessionCount').innerText = 0;
             }
-            alert('৫০টি ট্যাপ পূর্ণ হয়েছে! বিজ্ঞাপন ওপেন হচ্ছে...');
+            alert('৬০টি ট্যাপ পূর্ণ হয়েছে! বিজ্ঞাপন ওপেন হচ্ছে...');
             window.open(getRandomAd(), '_blank');
         }
     }
@@ -929,7 +929,7 @@
 
             db.ref('users/' + uid).update({ token: globalToken, balance: globalBalance });
             alert(`${tokensToExchange}টি এআর টোকেন সফলভাবে এক্সচেঞ্জ করে ৳${calculatedTaka.toFixed(2)} মূল ব্যালেন্সে যোগ করা হয়েছে!`);
-            document.getElementById('exchangeAmountInput').value = '1000';
+            document.getElementById('exchangeAmountInput').value = '1100';
             calcExchangeValue();
         });
     }
@@ -947,7 +947,7 @@
             const acc = document.getElementById('wAcc').value;
 
             if (totalRefers < 3 || totalAdsWatched < 120) {
-                alert(`শর্ত পূরণ হয়নি!\n* শর্ত: অন্তত ৩টি রেফার (আপনার আছে: ${totalRefers})\n* শর্ত: অন্তত ১২০টি অ্যাড (আপনার আছে: ${totalAdsWatched})`);
+                alert(`শর্ত পূরণ হয়নি!\n* শর্ত: অন্তত ২টি রেফার (আপনার আছে: ${totalRefers})\n* শর্ত: অন্তত ১২০টি অ্যাড (আপনার আছে: ${totalAdsWatched})`);
                 return;
             }
             if (amount > globalBalance) { alert('পর্যাপ্ত ব্যালেন্স নেই!'); return; }
